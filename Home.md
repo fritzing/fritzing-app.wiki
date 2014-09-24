@@ -1,2 +1,9 @@
 Welcome to the developer wiki of [Fritzing](http://fritzing.org/)!
-See the list of pages on the right.
+
+1. [Building Fritzing](1.-Building-Fritzing)
+  1. [Mac notes](1.1-Mac-notes)
+  1. [Windows notes](1.2-Windows-notes)
+  1. [Linux notes](1.3-Linux-notes)
+1. [Developer Guide](2.-Developer-Guide)
+  1. [Part file format](2.1-Part-file-format)
+  1. [Sketch file format](2.2-Sketch-file-format)
