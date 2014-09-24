@@ -1,1 +1,0 @@
-Fritzing - [www.fritzing.org](http://www.fritzing.org)
