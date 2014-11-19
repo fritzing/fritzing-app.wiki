@@ -7,3 +7,4 @@ Welcome to the developer wiki of [Fritzing](http://fritzing.org/)!
 1. [Developer Guide](2.-Developer-Guide)
   1. [Part file format](2.1-Part-file-format)
   1. [Sketch file format](2.2-Sketch-file-format)
+1. [Command Line Options](3.-Command-Line-Options)
