@@ -5,4 +5,5 @@
 1. [Developer Guide](2.-Developer-Guide)
   1. [Part file format](2.1-Part-file-format)
   1. [Sketch file format](2.2-Sketch-file-format)
+  1. [Adding a platform to Code View](2.3-Adding-a-platform-to-Code-view)
 1. [Command Line Options](3.-Command-Line-Options)
