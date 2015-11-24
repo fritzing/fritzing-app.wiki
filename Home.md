@@ -12,3 +12,4 @@ If you are interested in contributing to the development of fritzing, then you s
   1. [Sketch file format](2.2-Sketch-file-format)
   1. [Adding a platform to Code view](2.3-Adding-a-platform-to-Code-view)
 1. [Command Line Options](3.-Command-Line-Options)
+1. [Publishing a release](4.-Publishing-a-Release)
