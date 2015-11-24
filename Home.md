@@ -1,8 +1,8 @@
-Welcome to the developer wiki of [Fritzing](http://fritzing.org/)!
+Welcome to the developer wiki of [fritzing](http://fritzing.org/)!
 
-If you are interested in contributing to the development of Fritzing, then you should find all kinds of useful information here. Don't hesitate to contribute to this wiki if things are unclear.
+If you are interested in contributing to the development of fritzing, then you should find all kinds of useful information here. Don't hesitate to contribute to this wiki if things are unclear.
 
-1. [Building Fritzing](1.-Building-Fritzing)
+1. [Building fritzing](1.-Building-Fritzing)
   1. [Mac notes](1.1-Mac-notes)
   1. [Windows notes](1.2-Windows-notes)
   1. [Linux notes](1.3-Linux-notes)
