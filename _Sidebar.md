@@ -8,5 +8,6 @@
   1. [Sketch file format](2.2-Sketch-file-format)
   1. [Adding a platform to Code View](2.3-Adding-a-platform-to-Code-view)
 1. [Command Line Options](3.-Command-Line-Options)
+  1. [Running fritzing as a server](3.1-Running-fritzing-as-a-server)
 1. [Publishing a release](4.-Publishing-a-Release)
   1. [via Linux on a virtual box](4.1-Via-Linux-on-a-virtual-box)
