@@ -9,3 +9,4 @@
   1. [Adding a platform to Code View](2.3-Adding-a-platform-to-Code-view)
 1. [Command Line Options](3.-Command-Line-Options)
 1. [Publishing a release](4.-Publishing-a-Release)
+  1. [via Linux on a virtual box](4.1-Via-Linux-on-a-virtual-box)
