@@ -2,7 +2,7 @@ Welcome to the developer wiki of [fritzing](http://fritzing.org/)!
 
 If you are interested in contributing to the development of fritzing, then you should find all kinds of useful information here. Don't hesitate to contribute to this wiki if things are unclear.
 
-If you are new to fritzing, you can look for tickets labeled 'grab me' or 'easy start'.
+If you are new to fritzing, you can look for tickets labeled 'grab me', 'easy start' or 'challenging start'
 
 1. [Building fritzing](1.-Building-Fritzing)
    1. [Mac notes](1.1-Mac-notes)
