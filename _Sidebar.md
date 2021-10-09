@@ -11,5 +11,4 @@
    1. [Adding language translations](2.5-Adding-language-translations)
 1. [Command Line Options](3.-Command-Line-Options)
    1. [Running fritzing as a server](3.1-Running-fritzing-as-a-server)
-1. [Publishing a release](4.-Publishing-a-Release)
-   1. [via Linux on a virtual box](4.1-Via-Linux-on-a-virtual-box)
+
